@@ -2,58 +2,55 @@
 
 ## About the Internship
 
-This repository contains the Java programming tasks and projects completed as part of my learning and internship activities with **Cognifyz IT Solutions Pvt. Ltd.**
+This repository contains the Java programming tasks and programs completed during my Software Development Internship at **Cognifyz IT Solutions Pvt. Ltd.**
 
-I was selected for the position of **Software Development Intern**. This opportunity helped me develop my programming knowledge, improve logical thinking, and gain practical experience in Java.
+This internship helped me improve my Java programming skills, develop logical thinking, strengthen problem-solving abilities, and gain practical coding experience.
 
 ## Internship Details
 
 - **Company:** Cognifyz IT Solutions Pvt. Ltd.
-- **Internship Role:** Software Development Intern
-- **Offer Letter Date:** 19 September 2026
-- **Domain:** Software Development
-- **Programming Language:** Java
+- **Role:** Software Development Intern
+- **Internship Domain:** Software Development
+- **Internship Duration:** 19 September 2026 – 19 October 2026
+- **Internship Status:** Successfully Completed
+- **Certificate Date:** 19 October 2026
 
 ## Technologies Used
 
 - Java
 - Object-Oriented Programming (OOP)
-- Java Collections
-- Control Statements
 - Loops and Conditional Statements
+- Basic Programming Concepts
 
-## Projects and Tasks
+## Projects and Tasks Completed
 
 ### 1. Number Pattern
 **File:** `NumberPattern.java`
 
 - Developed a Java program to print number patterns.
-- Used nested loops to generate the pattern.
-- Practiced loops and basic programming logic.
+- Practiced nested loops and iteration.
+- Improved logical thinking and programming skills.
 
 ### 2. Quiz Game
 **File:** `QuizGame.java`
 
-- Developed a simple interactive quiz game using Java.
-- Displays multiple-choice questions.
-- Checks answers and calculates the final score.
+- Developed a simple quiz game using Java.
 - Practiced conditional statements and user input handling.
+- Improved programming logic.
 
 ### 3. Task Manager
 **File:** `TaskManager.java`
 
-- Developed a simple console-based task management application.
-- Implemented Create, Read, Update, and Delete (CRUD) operations.
-- Used ArrayList to store and manage tasks.
-- Practiced classes, objects, and methods.
+- Developed a basic task management application using Java.
+- Practiced organizing and managing tasks through programming.
+- Improved understanding of Java programming concepts.
 
 ### 4. Temperature Converter
 **File:** `TemperatureConverter.java`
 
-- Developed a temperature conversion application using Java.
-- Converts Celsius to Fahrenheit.
-- Converts Fahrenheit to Celsius.
-- Practiced mathematical operations and conditional statements.
+- Developed a temperature conversion program using Java.
+- Practiced mathematical operations.
+- Implemented temperature conversions between Celsius and Fahrenheit.
 
 ## Repository Structure
 
@@ -71,41 +68,54 @@ cognifyz-internship/
 └── README.md
 ```
 
-## Key Learnings
+## Skills Gained
 
-- Improved Java programming skills.
-- Gained practical knowledge of Object-Oriented Programming.
-- Understood the implementation of CRUD operations.
-- Improved problem-solving and logical thinking.
-- Practiced writing and executing Java programs.
-- Gained experience in developing simple applications.
+- Java Programming
+- Problem Solving
+- Logical Thinking
+- Object-Oriented Programming
+- Programming Fundamentals
+- Practical Coding Experience
 
 ## How to Run the Programs
 
 1. Install Java JDK on your computer.
 2. Clone or download this repository.
-3. Open the Java files in an IDE or terminal.
-4. Compile the required Java file.
-
-Example:
+3. Open the Java files using any Java IDE or terminal.
+4. Compile the program using:
 
 ```bash
 javac NumberPattern.java
+```
+
+5. Run the program using:
+
+```bash
 java NumberPattern
 ```
 
-Repeat the same process for the other Java programs by changing the filename.
+Repeat the same steps for the other Java programs.
+
+## Internship Completion
+
+I have successfully completed my one-month Software Development Internship at **Cognifyz IT Solutions Pvt. Ltd.**
+
+I received my official Internship Completion Certificate dated **19 October 2026**.
+
+This internship was a valuable learning experience that helped me improve my technical skills and gain practical exposure to software development.
+
+## Acknowledgement
+
+I sincerely thank **Cognifyz IT Solutions Pvt. Ltd.** for providing me with this internship opportunity and helping me enhance my programming knowledge and skills.
 
 ## Author
 
 **Divya Dharshini V.**
 
-GitHub: [divyadharshini58585-cmyk](https://github.com/divyadharshini58585-cmyk)
-
-## Acknowledgement
-
-I would like to thank **Cognifyz IT Solutions Pvt. Ltd.** for providing me with this internship opportunity and helping me improve my software development and programming skills.
+- **Course:** B.E. Computer Science and Engineering
+- **College:** R.M.K. Engineering College
+- **GitHub:** [divyadharshini58585-cmyk](https://github.com/divyadharshini58585-cmyk)
 
 ---
 
-**Thank you for visiting my repository!**
+⭐ Thank you for visiting my repository!
